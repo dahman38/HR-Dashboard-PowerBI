@@ -1,5 +1,5 @@
 # HR Dashboard - Power BI Analytics Project
-
+![HR Dashboard Overview](screenshots/dashboard_overview.png)
 A comprehensive interactive Power BI dashboard analyzing employee attrition patterns, department performance, and workforce demographics across an organization of 1,403 employees.
 
 ## Table of Contents
@@ -88,6 +88,7 @@ The dashboard correlates satisfaction levels with attrition outcomes:
 ---
 
 ## Data Preparation & Cleaning
+![Power Query Steps](screenshots/powerquery_steps.png)
 
 All data transformations were performed in **Power Query** to ensure data quality and consistency before visualization.
 
@@ -231,30 +232,6 @@ This formula divides total attrition count by total employee count, with a defau
 
 ---
 
-## How to Use
-
-### Prerequisites:
-
-- **Microsoft Power BI Desktop** (free version available at https://powerbi.microsoft.com/desktop/)
-- Windows 10 or later, or Mac with supported Power BI version
-- Minimum 4GB RAM, 2GB free disk space
-
-### Opening the Dashboard:
-
-1. **Download the Files**
-   - Clone or download this repository
-   - Locate the file: `HR_dashboard.pbix`
-
-2. **Open in Power BI Desktop**
-   - Launch Microsoft Power BI Desktop
-   - Click **File > Open** (or Ctrl+O)
-   - Navigate to and select `HR_dashboard.pbix`
-   - Wait for the file to load (typically 5-10 seconds)
-
-3. **Refresh Data** (if needed)
-   - Click **Home > Refresh** to reload data from the source CSV file
-   - Ensure the data source path is correctly configured if you move files
-
 ### Interacting with the Dashboard:
 
 **Using Filters:**
@@ -284,12 +261,13 @@ This formula divides total attrition count by total employee count, with a defau
 
 ```
 HR-Dashboard-PowerBI/
-├── README.md                          # This file - complete project documentation
-├── HR_dashboard.pbix                  # Power BI dashboard file (main deliverable)
-├── HR_Analytics-4.csv                 # Source dataset (1,480 employee records)
-└── Screenshots/
-    ├── dashboard_overview.png         # Full dashboard screenshot
-    └── powerquery_steps.png           # Power Query transformation steps
+├── README.md
+├── HR_dashboard.pbix
+├── data/
+│   └── HR_Analytics-4.csv
+└── screenshots/
+    ├── dashboard_overview.png
+    └── powerquery_steps.png
 ```
 
 ### File Descriptions:
